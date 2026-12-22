@@ -180,6 +180,9 @@ body.online-body footer a{color:#cbd8d3}
 }
 </style>
 </head><body class="online-body">
+<script>
+(function(){var GCLID_COOKIE="pbf_gclid";function setCookie(n,v){document.cookie=n+"="+encodeURIComponent(v)+";path=/;SameSite=Lax;Secure"}function getCookie(n){var p=n+"=",a=document.cookie.split(";");for(var i=0;i<a.length;i++){var c=a[i].trim();if(c.indexOf(p)===0)return decodeURIComponent(c.substring(p.length))}return null}window.__pbfGclid={GCLID_COOKIE:GCLID_COOKIE,getCookie:getCookie,setCookie:setCookie};var gclid=new URLSearchParams(window.location.search).get("gclid");if(gclid){setCookie(GCLID_COOKIE,gclid);document.body.setAttribute("data-gclid",gclid)}else{var storedValue=getCookie(GCLID_COOKIE);if(storedValue)document.body.setAttribute("data-gclid",storedValue)}})();
+</script>
 <header class="top"><div class="w"><a class="brand" href="/"><i>1,00</i>Cote Claire Paris</a><button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="online-nav"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><nav id="online-nav" aria-label="Navigation principale"><ul><li><a href="/operateurs/">Opérateurs</a></li><li><a href="/comparatif/">Comparatif</a></li><li><a href="/guides/">Guides</a></li><li><a href="/jeu-responsable/">Jeu responsable</a></li></ul></nav></div></header>
 <main id="contenu">
 <div class="hero online-hero"><div class="w"><h1>Sélection des meilleures offres en ligne</h1><p>Découvrez nos plateformes partenaires du moment avec leurs bonus de bienvenue exclusifs.</p></div></div>
@@ -188,5 +191,6 @@ body.online-body footer a{color:#cbd8d3}
 <footer><div class="w"><ul><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/conditions-utilisation/">Conditions d’utilisation</a></li><li><a href="/confidentialite/">Confidentialité</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="/contact/">Contact</a></li></ul><p>Cote Claire Paris — 18+ | Jouer comporte des risques : endettement, isolement, dépendance. Appelez le 09 74 75 13 13.</p></div></footer>
 <script>
 (function(){var b=document.getElementById('burger'),n=document.getElementById('online-nav');if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})}})();
+(function(){var g=window.__pbfGclid;var gclid=(g&&g.getCookie(g.GCLID_COOKIE))||document.body.getAttribute("data-gclid");if(gclid){var links=document.querySelectorAll(".online-card .online-btn");for(var i=0;i<links.length;i++){var partnerUrl=links[i].getAttribute("href");if(partnerUrl){links[i].setAttribute("href",partnerUrl+gclid)}}}})();
 </script>
 </body></html>
