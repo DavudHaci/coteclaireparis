@@ -41,6 +41,12 @@ const ONLINE_BRANDS = [
     img: '/images/infernos.webp'
   },
   {
+    name: 'LuckQuack',
+    url: 'https://lucklinkq.ink/awptgomub?subid=LuckQuack-BDANTETA008&visit_id=',
+    bonusText: "Jusqu’à 12 000 € + 450 TG",
+    img: '/images/luckquack.png'
+  },
+  {
     name: 'BigDrago',
     url: 'https://go.viix.partners/visit/?bta=35093&brand=bigdrago&nci=5341&utm_campaign=BigDrago-BDANTETA008&afp=',
     bonusText: '470 % JUSQU À 16000 € + 470 TG',
