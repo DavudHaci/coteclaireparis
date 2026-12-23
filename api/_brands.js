@@ -36,7 +36,7 @@ const BRANDS = [
 const ONLINE_BRANDS = [
   {
     name: 'Infernos',
-    url: 'https://ifrs.kronvax.com/?mid=399471_2289896&subid=Inferno-BDANTETA008&clickid=',
+    url: 'https://ifrs.kronvax.com/?mid=398815_2283842&subid=Infernos-BDANTETA008&clickid=',
     bonusText: '375% JUSQU’À 2 000 € + 300 TOURS GRATUITS',
     img: '/images/infernos.webp'
   },
