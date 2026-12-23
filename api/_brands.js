@@ -35,6 +35,12 @@ const BRANDS = [
 
 const ONLINE_BRANDS = [
   {
+    name: 'Slotorado',
+    url: 'https://bestcpa.online/click?o=857&a=75&sub_id1=Slotorado-BDANTETA008&aff_click_id=',
+    bonusText: '450% jusqu’à 5500 € + 1000 TG',
+    img: '/images/rado.png'
+  },
+  {
     name: 'Infernos',
     url: 'https://ifrs.kronvax.com/?mid=398815_2283842&subid=Infernos-BDANTETA008&clickid=',
     bonusText: '375% JUSQU’À 2 000 € + 300 TOURS GRATUITS',
