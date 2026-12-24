@@ -35,6 +35,12 @@ const BRANDS = [
 
 const ONLINE_BRANDS = [
   {
+    name: 'SpinFox',
+    url: 'https://bestcpa.online/click?o=859&a=75&sub_id1=SpinFox-BDANTETA008&aff_click_id=',
+    bonusText: "400% jusqu'à 1000 € + 250 TG",
+    img: '/images/fox.png'
+  },
+  {
     name: 'Slotorado',
     url: 'https://bestcpa.online/click?o=857&a=75&sub_id1=Slotorado-BDANTETA008&aff_click_id=',
     bonusText: '450% jusqu’à 5500 € + 1000 TG',
