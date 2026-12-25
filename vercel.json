@@ -1,10 +1,5 @@
 {
  "trailingSlash": true,
- "functions": {
-  "api/render.js": {
-   "includeFiles": "{index.html,online.html,operateurs/index.html,comparatif/index.html}"
-  }
- },
  "headers": [
   {
    "source": "/(.*)",
